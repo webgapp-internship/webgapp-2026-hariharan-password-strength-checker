@@ -52,6 +52,5 @@
 #         re.search(r"[!@#$%^&*()_+]", pwd)):
 #         return "Strong"
 #     return "Weak"
-``
 # print(check_password_strength()) 
 
